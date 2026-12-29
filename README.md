@@ -11,10 +11,6 @@ The project uses the **Observer** pattern. `MovieFlix` is the subject and each `
 Users subscribe to their favorite genres and can change them at any time.
 When a movie is uploaded, only the users subscribed to its genre receive a notification with its name and genre.
 
-## UML diagram
-
-![UML class diagram](docs/uml.png)
-
 ## Run
 
 ```
